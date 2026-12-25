@@ -4,8 +4,10 @@
 [![Fabric](https://img.shields.io/badge/Mod%20Loader-Fabric-DBB692)](https://fabricmc.net/)
 [![Latest release](https://img.shields.io/github/v/release/xraiderty1/HogRaider-Client)](https://github.com/xraiderty1/HogRaider-Client/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/xraiderty1/HogRaider-Client/total)](https://github.com/xraiderty1/HogRaider-Client/releases)
-[!NOTE]
-Disclaimer: This mod includes simulated slot machine minigames designed purely for in-game entertainment. All mechanics rely exclusively on fictional in-game currency and items with zero real-world monetary value. This project does not promote, endorse, or encourage real-life gambling.
+
+> [!NOTE]
+> **Disclaimer:** This mod includes simulated slot machine minigames designed purely for in-game entertainment. All mechanics rely exclusively on fictional in-game currency and items with zero real-world monetary value. This project does not promote, endorse, or encourage real-life gambling.
+
 
 **A highly customizable Minecraft Java Edition client designed for players who want more control over their gameplay, visuals, music, and multiplayer experience.**
 
